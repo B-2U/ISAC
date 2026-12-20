@@ -99,6 +99,7 @@ async fn main() {
         ],
         prefix_options: poise::PrefixFrameworkOptions {
             prefix: Some(prefix.into()),
+            ignore_bots: false,
             mention_as_prefix: true,
             ..Default::default()
         },
