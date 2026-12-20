@@ -10,7 +10,7 @@ on:
 jobs:
   get-msrv:
     name: Get declared MSRV from Cargo.toml
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     outputs:
       msrv: ${{ steps.get_msrv.outputs.msrv }}
     steps:
@@ -30,7 +30,7 @@ jobs:
     env:
       # Emit backtraces on panics.
       RUST_BACKTRACE: 1
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
